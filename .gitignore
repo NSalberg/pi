@@ -1,0 +1,4 @@
+.env
+.pi/npm/node_modules/
+.pi/npm/.cache/
+.pi/skills/pi-skills/.git/
